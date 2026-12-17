@@ -1,0 +1,165 @@
+{
+  "browser": "158.0.8127.108",
+  "viewports": [
+    {
+      "width": 1400,
+      "height": 21013,
+      "count": 18,
+      "overflow": 0,
+      "maxGap": 0,
+      "decoded": true,
+      "gif": 4
+    },
+    {
+      "width": 768,
+      "height": 11527,
+      "count": 18,
+      "overflow": 0,
+      "maxGap": 0,
+      "decoded": true,
+      "gif": 4
+    },
+    {
+      "width": 390,
+      "height": 5853,
+      "count": 18,
+      "overflow": 0,
+      "maxGap": 0,
+      "decoded": true,
+      "gif": 4
+    },
+    {
+      "width": 320,
+      "height": 4803,
+      "count": 18,
+      "overflow": 0,
+      "maxGap": 0,
+      "decoded": true,
+      "gif": 4
+    }
+  ],
+  "motion": [
+    {
+      "name": "detail",
+      "changed": true
+    },
+    {
+      "name": "finder",
+      "changed": true
+    },
+    {
+      "name": "kit",
+      "changed": true
+    },
+    {
+      "name": "mobile",
+      "changed": true
+    }
+  ],
+  "joins": [
+    {
+      "at": "02_storefront.png",
+      "sourceY": 3376,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "03_identity.png",
+      "sourceY": 6008,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "04_footwear.png",
+      "sourceY": 8228,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "05_catalogue.png",
+      "sourceY": 10828,
+      "meanDelta": 0.0226,
+      "channelsOver8": 0
+    },
+    {
+      "at": "06_detail.gif",
+      "sourceY": 15068,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "07_construction.png",
+      "sourceY": 16620,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "08_shoe_finder.png",
+      "sourceY": 19040,
+      "meanDelta": 0.0373,
+      "channelsOver8": 0
+    },
+    {
+      "at": "09_finder.gif",
+      "sourceY": 20220,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "10_match.png",
+      "sourceY": 21884,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "11_comparison.png",
+      "sourceY": 24404,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "12_essentials.png",
+      "sourceY": 27564,
+      "meanDelta": 0.0004,
+      "channelsOver8": 0
+    },
+    {
+      "at": "13_kit.gif",
+      "sourceY": 29576,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "14_kit_breakdown.png",
+      "sourceY": 31616,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "15_responsive.png",
+      "sourceY": 33076,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "16_mobile.gif",
+      "sourceY": 35916,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "17_journal.png",
+      "sourceY": 37906,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    },
+    {
+      "at": "18_finish.png",
+      "sourceY": 40626,
+      "meanDelta": 0,
+      "channelsOver8": 0
+    }
+  ],
+  "errors": [],
+  "sourceAnimation": 4
+}

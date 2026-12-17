@@ -1,0 +1,9 @@
+{
+  "name": "pace-portfolio",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "playwright": "1.66.0"
+  }
+}

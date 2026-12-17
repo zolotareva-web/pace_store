@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.cache/
+.vite/
+coverage/
+playwright-report/
+test-results/
+BEHANCE_EXPORT/
+.agents/
+*.zip
+.DS_Store
+Thumbs.db

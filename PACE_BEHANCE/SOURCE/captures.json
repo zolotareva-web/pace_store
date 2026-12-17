@@ -1,0 +1,394 @@
+{
+  "stats": {
+    "home": [
+      1440,
+      1410
+    ],
+    "track": [
+      1440,
+      742
+    ],
+    "trail": [
+      1440,
+      742
+    ],
+    "catalog": [
+      1350,
+      1320
+    ],
+    "wear": [
+      1350,
+      1320
+    ],
+    "detail": [
+      1232,
+      1040
+    ],
+    "selected": [
+      1232,
+      1040
+    ],
+    "basket": [
+      1232,
+      1040
+    ],
+    "result": [
+      1260,
+      890
+    ],
+    "compare": [
+      1260,
+      1510
+    ],
+    "kit": [
+      1260,
+      960
+    ],
+    "journal": [
+      1250,
+      1330
+    ],
+    "tablet": [
+      768,
+      1024
+    ],
+    "phoneHome": [
+      390,
+      844
+    ],
+    "phoneFinder": [
+      390,
+      844
+    ],
+    "phoneCatalog": [
+      390,
+      844
+    ],
+    "phonePdp": [
+      390,
+      844
+    ],
+    "phoneOrder": [
+      390,
+      844
+    ],
+    "phoneReceipt": [
+      390,
+      844
+    ],
+    "phoneAccount": [
+      390,
+      844
+    ],
+    "phoneJournal": [
+      390,
+      844
+    ],
+    "phoneKit": [
+      390,
+      844
+    ],
+    "phoneGear": [
+      390,
+      844
+    ],
+    "phoneRead": [
+      390,
+      844
+    ]
+  },
+  "dims": {
+    "detail": [
+      1232,
+      752
+    ],
+    "finder": [
+      710,
+      760
+    ],
+    "kit": [
+      1260,
+      938
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "state": {
+    "detail": [
+      {
+        "filename": "frames/detail/00.png",
+        "pt": null,
+        "hold": 85
+      },
+      {
+        "filename": "frames/detail/01.png",
+        "pt": [
+          242,
+          600
+        ],
+        "hold": 74
+      },
+      {
+        "filename": "frames/detail/02.png",
+        "pt": [
+          361,
+          600
+        ],
+        "hold": 74
+      },
+      {
+        "filename": "frames/detail/03.png",
+        "pt": [
+          481,
+          600
+        ],
+        "hold": 74
+      },
+      {
+        "filename": "frames/detail/04.png",
+        "pt": [
+          600,
+          600
+        ],
+        "hold": 110
+      },
+      {
+        "filename": "frames/detail/05.png",
+        "pt": [
+          123,
+          600
+        ],
+        "hold": 74
+      },
+      {
+        "filename": "frames/detail/06.png",
+        "pt": [
+          789,
+          245
+        ],
+        "hold": 90
+      },
+      {
+        "filename": "frames/detail/07.png",
+        "pt": [
+          737,
+          245
+        ],
+        "hold": 55
+      },
+      {
+        "filename": "frames/detail/08.png",
+        "pt": [
+          1103,
+          370
+        ],
+        "hold": 102
+      }
+    ],
+    "finder": [
+      {
+        "filename": "frames/finder/00.png",
+        "pt": null,
+        "hold": 70
+      },
+      {
+        "filename": "frames/finder/01.png",
+        "pt": [
+          545,
+          448
+        ],
+        "hold": 65
+      },
+      {
+        "filename": "frames/finder/02.png",
+        "pt": [
+          609,
+          606
+        ],
+        "hold": 60
+      },
+      {
+        "filename": "frames/finder/03.png",
+        "pt": [
+          237,
+          376
+        ],
+        "hold": 65
+      },
+      {
+        "filename": "frames/finder/04.png",
+        "pt": [
+          609,
+          462
+        ],
+        "hold": 60
+      },
+      {
+        "filename": "frames/finder/05.png",
+        "pt": [
+          237,
+          304
+        ],
+        "hold": 65
+      },
+      {
+        "filename": "frames/finder/06.png",
+        "pt": [
+          609,
+          462
+        ],
+        "hold": 60
+      },
+      {
+        "filename": "frames/finder/07.png",
+        "pt": [
+          237,
+          345
+        ],
+        "hold": 65
+      },
+      {
+        "filename": "frames/finder/08.png",
+        "pt": [
+          609,
+          575
+        ],
+        "hold": 60
+      },
+      {
+        "filename": "frames/finder/09.png",
+        "pt": [
+          558,
+          345
+        ],
+        "hold": 65
+      },
+      {
+        "filename": "frames/finder/10.png",
+        "pt": [
+          609,
+          503
+        ],
+        "hold": 60
+      },
+      {
+        "filename": "frames/finder/11.png",
+        "pt": [
+          237,
+          420
+        ],
+        "hold": 65
+      }
+    ],
+    "kit": [
+      {
+        "filename": "frames/kit/00.png",
+        "pt": null,
+        "hold": 110
+      },
+      {
+        "filename": "frames/kit/01.png",
+        "pt": [
+          563,
+          229
+        ],
+        "hold": 125
+      },
+      {
+        "filename": "frames/kit/02.png",
+        "pt": [
+          718,
+          229
+        ],
+        "hold": 125
+      },
+      {
+        "filename": "frames/kit/03.png",
+        "pt": [
+          850,
+          229
+        ],
+        "hold": 125
+      },
+      {
+        "filename": "frames/kit/04.png",
+        "pt": [
+          1003,
+          229
+        ],
+        "hold": 125
+      },
+      {
+        "filename": "frames/kit/05.png",
+        "pt": [
+          161,
+          229
+        ],
+        "hold": 125
+      }
+    ],
+    "mobile": [
+      {
+        "filename": "frames/mobile/00.png",
+        "pt": null,
+        "hold": 85
+      },
+      {
+        "filename": "frames/mobile/01.png",
+        "pt": null,
+        "hold": 80
+      },
+      {
+        "filename": "frames/mobile/02.png",
+        "pt": [
+          59,
+          452
+        ],
+        "hold": 100
+      },
+      {
+        "filename": "frames/mobile/03.png",
+        "pt": null,
+        "hold": 7
+      },
+      {
+        "filename": "frames/mobile/04.png",
+        "pt": null,
+        "hold": 7
+      },
+      {
+        "filename": "frames/mobile/05.png",
+        "pt": null,
+        "hold": 7
+      },
+      {
+        "filename": "frames/mobile/06.png",
+        "pt": null,
+        "hold": 7
+      },
+      {
+        "filename": "frames/mobile/07.png",
+        "pt": null,
+        "hold": 145
+      },
+      {
+        "filename": "frames/mobile/08.png",
+        "pt": null,
+        "hold": 108
+      },
+      {
+        "filename": "frames/mobile/09.png",
+        "pt": null,
+        "hold": 112
+      },
+      {
+        "filename": "frames/mobile/10.png",
+        "pt": null,
+        "hold": 135
+      }
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,62 @@
+PACE   /   Публикация на Behance
+
+С ЧЕГО НАЧАТЬ
+
+1. Распакуй весь архив. Открой START.html в браузере. Внутри показаны те же 18 файлов, что пойдут на Behance. Если в системе включено уменьшение движения, здесь появятся первые кадры. Для просмотра отдельной анимации открой сам GIF в браузере.
+
+2. В редакторе проекта добавь 18 изображений из папки UPLOAD_READY по порядку с 01 по 18. Каждый файл должен занимать отдельную строку одной ширины. Выбери обычные изображения, без фотосетки. Сохрани GIF на местах 06, 09, 13 и 16. Порядок и описания для поля Alt Text есть в order.md.
+
+3. В Styles выставь Module Spacing на 0 px. Применяй одинаковую ширину ко всем фрагментам. Заголовки и подписи уже в макете. Дополнительные текстовые модули между изображениями нарушат композицию.
+
+4. Выбери обложку отдельно. Советую COVERS/01_city.png с бегуньей и крупным логотипом. Альтернативы — 02_terra.png с кроссовком и 03_track.png с беговой дорожкой. Маленькие версии можно сравнить в PREVIEW/covers.png.
+
+5. Проверь предпросмотр перед публикацией. Сверь начало и конец каждого GIF, прилегание фрагментов и загрузку на телефоне. Сравни со START.html. Если редактор поменял порядок, восстанови его по номерам.
+
+6. Скопируй название и описание ниже в поля проекта. Текст на русском дан для выбора. Файлы PREVIEW и ZIP в сам лонгрид не добавляй. Отдельный ролик есть в полном архиве. Его можно показать после финала или использовать самостоятельно.
+
+НАЗВАНИЕ
+
+PACE — Running Store · E-commerce UX/UI Design
+
+ОПИСАНИЕ НА АНГЛИЙСКОМ
+
+A first 5K in the park and a marathon on city streets call for different gear. PACE is a running store concept built around that choice.
+
+Six questions turn a runner’s route, preferences and budget into a shortlist of shoes available in their size. Runners can compare three pairs, build a kit for a specific distance and see how each change affects the total. The case follows one runner from a marathon brief to a recommendation, then shows the mobile checkout in action.
+
+The project brings together a visual identity, Cyrillic typography, art direction and a working Russian-language storefront.
+
+ОПИСАНИЕ НА РУССКОМ
+
+Для первых пяти километров в парке и марафона по городским улицам нужна разная экипировка. PACE — концепция бегового магазина, в котором выбор начинается с маршрута.
+
+Шесть вопросов помогают найти кроссовки с учётом покрытия, предпочтений, бюджета и доступных размеров. Можно сравнить три пары, собрать комплект для своей дистанции и сразу увидеть, как меняется его стоимость. В кейсе показано, как магазин подбирает пару для марафона и как проходит оформление заказа на телефоне.
+
+Проект объединяет айдентику, кириллическую типографику, арт-дирекшен и разработку русскоязычной витрины.
+
+CREATIVE FIELDS
+
+Web Design · UI/UX · Interaction Design
+
+ТЕГИ
+
+Ecommerce, Running, Web Design, UX Design, UI Design, Sportswear, Art Direction, Product Design, Responsive Design, Typography
+
+ИНСТРУМЕНТЫ
+
+React, TypeScript, Vite, React Router, HTML, CSS, SVG, OpenAI Codex, OpenAI ImageGen, Playwright, Node.js, Sharp, FFmpeg.
+
+АВТОРСТВО
+
+Портфолио zolotareva-web. Самостоятельная концепция для вымышленного бренда PACE. Внешний заказчик, награды и коммерческие результаты не заявляются. В разработке магазина и сборке кейса использован OpenAI Codex. Изображения кампании и ассортимента созданы с OpenAI ImageGen. Экраны и состояния сняты с работающей локальной версии сайта. Для показа выбран темп воспроизведения и добавлено движение курсора. Музыка синтезирована для ролика программно.
+
+Шрифты — Unbounded, Golos Text и IBM Plex Mono. Лицензии OFL лежат в SOURCE/website/public/fonts полного архива.
+
+СПРАВКА BEHANCE
+
+[Подготовка изображений](https://help.behance.net/hc/en-us/articles/204484614-Guide-Formatting-Images-For-Display-On-Behance)
+[Обложки](https://help.behance.net/hc/en-us/articles/360033998134-Guide-Cover-Images)
+[Настройка отступов](https://help.behance.net/hc/en-us/articles/360034537613-Guide-Editing-Styles-Layout)
+[Зацикливание GIF](https://help.behance.net/hc/en-us/articles/115004491127-FAQ-How-do-I-set-my-GIF-to-play-on-loop)
+[Подготовка видео](https://help.behance.net/hc/en-us/articles/204484624-Guide-Formatting-Audio-Video-For-Behance)
+

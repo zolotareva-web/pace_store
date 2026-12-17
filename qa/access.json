@@ -1,0 +1,46 @@
+{
+  "fonts": [
+    {
+      "fonts": [
+        {
+          "familyName": "Golos Text",
+          "postScriptName": "Golos-Text-Medium",
+          "isCustomFont": true,
+          "glyphCount": 32
+        }
+      ]
+    },
+    {
+      "fonts": [
+        {
+          "familyName": "Unbounded",
+          "postScriptName": "Unbounded-ExtraBold",
+          "isCustomFont": true,
+          "glyphCount": 32
+        }
+      ]
+    },
+    {
+      "fonts": [
+        {
+          "familyName": "IBM Plex Mono",
+          "postScriptName": "IBMPlexMono-Regular",
+          "isCustomFont": true,
+          "glyphCount": 32
+        }
+      ]
+    }
+  ],
+  "report": {
+    "/": [],
+    "/catalog/shoes": [],
+    "/product/flow-01": [],
+    "/finder": [],
+    "/kit": [],
+    "/compare": [],
+    "/profile": [],
+    "/journal": [],
+    "/cart": [],
+    "/checkout": []
+  }
+}

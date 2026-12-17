@@ -1,0 +1,195 @@
+{
+  "width": 1400,
+  "height": 21013,
+  "items": [
+    {
+      "key": "opening",
+      "top": 0,
+      "h": 740,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "intro",
+      "top": 740,
+      "h": 948,
+      "cut": false,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "storefront",
+      "top": 1688,
+      "h": 1316,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "identity",
+      "top": 3004,
+      "h": 1110,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "footwear",
+      "top": 4114,
+      "h": 1300,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "catalogue",
+      "top": 5414,
+      "h": 1870,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "productHead",
+      "top": 7284,
+      "h": 250,
+      "cut": false,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "detail",
+      "top": 7534,
+      "h": 776,
+      "cut": false,
+      "movie": true,
+      "rect": [
+        84,
+        26,
+        1232,
+        712
+      ]
+    },
+    {
+      "key": "construction",
+      "top": 8310,
+      "h": 1210,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "shoe_finder",
+      "top": 9520,
+      "h": 590,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "finder",
+      "top": 10110,
+      "h": 832,
+      "cut": false,
+      "movie": true,
+      "rect": [
+        28,
+        40,
+        710,
+        760
+      ]
+    },
+    {
+      "key": "match",
+      "top": 10942,
+      "h": 1260,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "comparison",
+      "top": 12202,
+      "h": 1580,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "essentials",
+      "top": 13782,
+      "h": 720,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "builderLead",
+      "top": 14502,
+      "h": 286,
+      "cut": false,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "kit",
+      "top": 14788,
+      "h": 1020,
+      "cut": false,
+      "movie": true,
+      "rect": [
+        70,
+        47,
+        1260,
+        930
+      ]
+    },
+    {
+      "key": "kit_breakdown",
+      "top": 15808,
+      "h": 730,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "responsive",
+      "top": 16538,
+      "h": 1420,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "mobile",
+      "top": 17958,
+      "h": 995,
+      "cut": false,
+      "movie": true,
+      "rect": [
+        505,
+        75,
+        390,
+        844
+      ]
+    },
+    {
+      "key": "journal",
+      "top": 18953,
+      "h": 1360,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    },
+    {
+      "key": "finish",
+      "top": 20313,
+      "h": 700,
+      "cut": true,
+      "movie": false,
+      "rect": null
+    }
+  ],
+  "wide": []
+}

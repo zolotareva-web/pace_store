@@ -1,0 +1,238 @@
+[
+  {
+    "key": "opening",
+    "top": 0,
+    "h": 740,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "01_opening",
+    "width": 2800,
+    "height": 3376,
+    "file": "01_opening.png"
+  },
+  {
+    "key": "storefront",
+    "top": 1688,
+    "h": 1316,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "02_storefront",
+    "width": 2800,
+    "height": 2632,
+    "file": "02_storefront.png"
+  },
+  {
+    "key": "identity",
+    "top": 3004,
+    "h": 1110,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "03_identity",
+    "width": 2800,
+    "height": 2220,
+    "file": "03_identity.png"
+  },
+  {
+    "key": "footwear",
+    "top": 4114,
+    "h": 1300,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "04_footwear",
+    "width": 2800,
+    "height": 2600,
+    "file": "04_footwear.png"
+  },
+  {
+    "key": "catalogue",
+    "top": 5414,
+    "h": 1870,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "05_catalogue",
+    "width": 2800,
+    "height": 4240,
+    "file": "05_catalogue.png"
+  },
+  {
+    "key": "detail",
+    "top": 7534,
+    "h": 776,
+    "cut": false,
+    "movie": true,
+    "rect": [
+      84,
+      26,
+      1232,
+      712
+    ],
+    "base": "06_detail",
+    "width": 2800,
+    "height": 1552,
+    "file": "06_detail.gif"
+  },
+  {
+    "key": "construction",
+    "top": 8310,
+    "h": 1210,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "07_construction",
+    "width": 2800,
+    "height": 2420,
+    "file": "07_construction.png"
+  },
+  {
+    "key": "shoe_finder",
+    "top": 9520,
+    "h": 590,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "08_shoe_finder",
+    "width": 2800,
+    "height": 1180,
+    "file": "08_shoe_finder.png"
+  },
+  {
+    "key": "finder",
+    "top": 10110,
+    "h": 832,
+    "cut": false,
+    "movie": true,
+    "rect": [
+      28,
+      40,
+      710,
+      760
+    ],
+    "base": "09_finder",
+    "width": 2800,
+    "height": 1664,
+    "file": "09_finder.gif"
+  },
+  {
+    "key": "match",
+    "top": 10942,
+    "h": 1260,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "10_match",
+    "width": 2800,
+    "height": 2520,
+    "file": "10_match.png"
+  },
+  {
+    "key": "comparison",
+    "top": 12202,
+    "h": 1580,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "11_comparison",
+    "width": 2800,
+    "height": 3160,
+    "file": "11_comparison.png"
+  },
+  {
+    "key": "essentials",
+    "top": 13782,
+    "h": 720,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "12_essentials",
+    "width": 2800,
+    "height": 2012,
+    "file": "12_essentials.png"
+  },
+  {
+    "key": "kit",
+    "top": 14788,
+    "h": 1020,
+    "cut": false,
+    "movie": true,
+    "rect": [
+      70,
+      47,
+      1260,
+      930
+    ],
+    "base": "13_kit",
+    "width": 2800,
+    "height": 2040,
+    "file": "13_kit.gif"
+  },
+  {
+    "key": "kit_breakdown",
+    "top": 15808,
+    "h": 730,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "14_kit_breakdown",
+    "width": 2800,
+    "height": 1460,
+    "file": "14_kit_breakdown.png"
+  },
+  {
+    "key": "responsive",
+    "top": 16538,
+    "h": 1420,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "15_responsive",
+    "width": 2800,
+    "height": 2840,
+    "file": "15_responsive.png"
+  },
+  {
+    "key": "mobile",
+    "top": 17958,
+    "h": 995,
+    "cut": false,
+    "movie": true,
+    "rect": [
+      505,
+      75,
+      390,
+      844
+    ],
+    "base": "16_mobile",
+    "width": 2800,
+    "height": 1990,
+    "file": "16_mobile.gif"
+  },
+  {
+    "key": "journal",
+    "top": 18953,
+    "h": 1360,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "17_journal",
+    "width": 2800,
+    "height": 2720,
+    "file": "17_journal.png"
+  },
+  {
+    "key": "finish",
+    "top": 20313,
+    "h": 700,
+    "cut": true,
+    "movie": false,
+    "rect": null,
+    "base": "18_finish",
+    "width": 2800,
+    "height": 1400,
+    "file": "18_finish.png"
+  }
+]

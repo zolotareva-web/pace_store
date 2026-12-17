@@ -1,0 +1,62 @@
+[
+  {
+    "name": "PACE",
+    "path": "film/s00.mp4",
+    "t": 2.8
+  },
+  {
+    "name": "Storefront",
+    "path": "film/s01.mp4",
+    "t": 4.4
+  },
+  {
+    "name": "Catalogue",
+    "path": "film/s02.mp4",
+    "t": 3.6
+  },
+  {
+    "name": "detail",
+    "path": "film/s03.mp4",
+    "t": 10.26
+  },
+  {
+    "name": "Material",
+    "path": "film/s04.mp4",
+    "t": 1.8
+  },
+  {
+    "name": "Shoe finder",
+    "path": "film/s05.mp4",
+    "t": 1.8
+  },
+  {
+    "name": "finder",
+    "path": "film/s06.mp4",
+    "t": 11.54
+  },
+  {
+    "name": "Recommendation",
+    "path": "film/s07.mp4",
+    "t": 3.2
+  },
+  {
+    "name": "Compare",
+    "path": "film/s08.mp4",
+    "t": 4.32
+  },
+  {
+    "name": "kit",
+    "path": "film/s09.mp4",
+    "t": 9.07
+  },
+  {
+    "name": "mobile",
+    "path": "film/s10.mp4",
+    "t": 7.93
+  },
+  {
+    "name": "Finish",
+    "path": "film/s11.mp4",
+    "t": 3.2
+  }
+]

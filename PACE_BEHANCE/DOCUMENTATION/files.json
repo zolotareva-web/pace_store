@@ -1,0 +1,181 @@
+{
+  "width": 2800,
+  "total": 42026,
+  "bytes": 62457166,
+  "checks": [
+    {
+      "file": "01_opening.png",
+      "width": 2800,
+      "height": 3376,
+      "top": 0,
+      "byteLength": 8545290,
+      "sha256": "29bb42dfc78da01c5ddd60b097d15fe2e42bf9812814b92333fb1fae151ca31e",
+      "alt": "PACE, an independent running store. Two runners in the morning sun and the desktop campaign."
+    },
+    {
+      "file": "02_storefront.png",
+      "width": 2800,
+      "height": 2632,
+      "top": 3376,
+      "byteLength": 3992492,
+      "sha256": "ebe0d6c8e460885da835708e443355c49fe7e35aee5dbf65a35ec1abc9072fe6",
+      "alt": "The Russian storefront leads from a running campaign to four shoe models."
+    },
+    {
+      "file": "03_identity.png",
+      "width": 2800,
+      "height": 2220,
+      "top": 6008,
+      "byteLength": 3860033,
+      "sha256": "b63a0581458151e9d45c19b9353ac740dd408d06bf3e1a7bdd0d19e51404a9c5",
+      "alt": "Cyrillic lettering in Unbounded, interface text in Golos Text and measurements in IBM Plex Mono."
+    },
+    {
+      "file": "04_footwear.png",
+      "width": 2800,
+      "height": 2600,
+      "top": 8228,
+      "byteLength": 2353013,
+      "sha256": "42da9cff03d9d591959f3b32daf92760a8c3e5bb3ed4d3d7f05b4927b13e4885",
+      "alt": "Six running shoes in profile, from everyday training to technical trails."
+    },
+    {
+      "file": "05_catalogue.png",
+      "width": 2800,
+      "height": 4240,
+      "top": 10828,
+      "byteLength": 2089423,
+      "sha256": "0820ecbd68f285675a4abfe1446a55017d4fc3ee158817ca9efd483c130b141f",
+      "alt": "Catalogue filters check whether the selected size is available in each colour of Flow 01."
+    },
+    {
+      "file": "06_detail.gif",
+      "width": 2800,
+      "height": 1552,
+      "top": 15068,
+      "byteLength": 3315827,
+      "sha256": "486c29607ff0f2020460b0fb0c85dd57c74d12ec4c1935611209743cb7ee7958",
+      "alt": "Tempo 03 product page. Inspect the outsole and mesh, change colour and choose a size.",
+      "frames": 81,
+      "seconds": 10.26,
+      "loop": 0
+    },
+    {
+      "file": "07_construction.png",
+      "width": 2800,
+      "height": 2420,
+      "top": 16620,
+      "byteLength": 8467822,
+      "sha256": "00c0d14a295b5852f68977152027a0910178523899032395a4390d063f914f82",
+      "alt": "Tempo 03 mesh and midsole. A 31 mm heel and a 25 mm forefoot give a 6 mm drop."
+    },
+    {
+      "file": "08_shoe_finder.png",
+      "width": 2800,
+      "height": 1180,
+      "top": 19040,
+      "byteLength": 6275470,
+      "sha256": "0d8a918dda4a97c3ae7fbdd018ee19a12e1686b96927261768ab2cafbaac6bca",
+      "alt": "A runner on a blue track introduces the six questions in the shoe finder."
+    },
+    {
+      "file": "09_finder.gif",
+      "width": 2800,
+      "height": 1664,
+      "top": 20220,
+      "byteLength": 505800,
+      "sha256": "e682dbb024fda0f3ef53f014dc7838d1ef56dba28ed06f600766feb243f4dcad",
+      "alt": "The runner chooses a marathon on asphalt, soft cushioning, EU 42 and a budget of 20,000 roubles.",
+      "frames": 110,
+      "seconds": 11.54,
+      "loop": 0
+    },
+    {
+      "file": "10_match.png",
+      "width": 2800,
+      "height": 2520,
+      "top": 21884,
+      "byteLength": 798636,
+      "sha256": "468fad3276d79c3a44fd7170429b20d7b398e4e2135c62ec637046a1bfaf8b54",
+      "alt": "The store filters by surface, price and stock, then recommends Glide 02 based on the answers."
+    },
+    {
+      "file": "11_comparison.png",
+      "width": 2800,
+      "height": 3160,
+      "top": 24404,
+      "byteLength": 1276030,
+      "sha256": "d398a914290857836216bb2a29a6736ac72d7878e5d1d9e1d0ad56acfd0cd57d",
+      "alt": "Glide, Flow and Drift compared by size, cushioning, materials and construction."
+    },
+    {
+      "file": "12_essentials.png",
+      "width": 2800,
+      "height": 2012,
+      "top": 27564,
+      "byteLength": 4969245,
+      "sha256": "cf4ff7d466b3b1b080efc30d7d1597b5bd16bc0cc37d626e3d492e10e5f9a01f",
+      "alt": "An overhead view of running gear introduces the kit builder."
+    },
+    {
+      "file": "13_kit.gif",
+      "width": 2800,
+      "height": 2040,
+      "top": 29576,
+      "byteLength": 2108126,
+      "sha256": "a412ed929bfd4e0fca960ce03de836b4059e6a24328b66e47bd668b664f002cd",
+      "alt": "The kit builder changes the outfit and recalculates the total for different runs.",
+      "frames": 50,
+      "seconds": 9.07,
+      "loop": 0
+    },
+    {
+      "file": "14_kit_breakdown.png",
+      "width": 2800,
+      "height": 1460,
+      "top": 31616,
+      "byteLength": 1140792,
+      "sha256": "1879e46697e15f3edb04e396133c81a79ec2c70f347ed09ce6060932654fa23c",
+      "alt": "A first-run kit with four pieces and an itemised price of 22,660 roubles."
+    },
+    {
+      "file": "15_responsive.png",
+      "width": 2800,
+      "height": 2840,
+      "top": 33076,
+      "byteLength": 1378266,
+      "sha256": "c15abd49d3315912788fd753c4736b4c0aca3aa7db861355f9ca1b4a7cf39794",
+      "alt": "Mobile home, shoe finder and catalogue screens on a cobalt running track."
+    },
+    {
+      "file": "16_mobile.gif",
+      "width": 2800,
+      "height": 1990,
+      "top": 35916,
+      "byteLength": 905893,
+      "sha256": "38230f4441c8ba095501cfdf8e87eda47aea1b8a55d18a2c312677aaf3c1f157",
+      "alt": "Mobile checkout for a pair of Flow 01 in EU 42, from size selection to order confirmation.",
+      "frames": 11,
+      "seconds": 7.93,
+      "loop": 0
+    },
+    {
+      "file": "17_journal.png",
+      "width": 2800,
+      "height": 2720,
+      "top": 37906,
+      "byteLength": 3633616,
+      "sha256": "0b334b83298bfb5249513412cd83a67ac90f824b7142a9d1e1994298e7e080eb",
+      "alt": "PACE Journal on tablet and phone. A comparison of road and trail shoes beside the journal index."
+    },
+    {
+      "file": "18_finish.png",
+      "width": 2800,
+      "height": 1400,
+      "top": 40626,
+      "byteLength": 6841392,
+      "sha256": "f1cced7409ce87efe0ae0861e27b040cc3741b97311911f9ad20f3ed2caf0d14",
+      "alt": "A trail runner in the mountains. PACE. Every runner has a pace."
+    }
+  ]
+}
