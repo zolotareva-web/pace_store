@@ -1,0 +1,41 @@
+[
+  {
+    "width": 320,
+    "items": [
+      {
+        "id": 0,
+        "color": 0,
+        "size": "42",
+        "qty": 1
+      }
+    ],
+    "shipping": 390,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "items": [
+      {
+        "id": 0,
+        "color": 0,
+        "size": "42",
+        "qty": 1
+      }
+    ],
+    "shipping": 390,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "items": [
+      {
+        "id": 0,
+        "color": 0,
+        "size": "42",
+        "qty": 1
+      }
+    ],
+    "shipping": 390,
+    "errors": []
+  }
+]
